@@ -1,4 +1,3 @@
-# Getting Started
 
 > 🚧 **datadict is not on Maven Central yet.** The first release, 0.1.0, is in progress. Until then, build it from source and install it into your local Maven repository. This page will switch to Maven Central coordinates when 0.1.0 ships.
 
