@@ -1,4 +1,4 @@
-<html><head></head><body><h1>Architecture</h1>
+<html><head></head><body>
 <p>datadict is built around <strong>ports and adapters</strong> (also called hexagonal architecture). A small core knows nothing about frameworks or databases. Everything specific to Spring, MongoDB or JPA lives in adapter modules that plug into the core through interfaces.</p>
 <p>The full reasoning is in <a href="https://github.com/jdholmes48/datadict/blob/main/docs/adr/0001-ports-and-adapters.md">ADR 0001: Ports and adapters, with compile-time generation</a>.</p>
 <h2>The big picture</h2>
